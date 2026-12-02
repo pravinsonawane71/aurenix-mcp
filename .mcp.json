@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "aurenix": {
+      "type": "http",
       "url": "https://aurenixlab.com/api/mcp"
     }
   }

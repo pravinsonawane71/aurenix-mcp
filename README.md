@@ -14,6 +14,7 @@ Add this remote server and press Connect. Aurenix opens in the browser. Sign in 
 {
   "mcpServers": {
     "aurenix": {
+      "type": "http",
       "url": "https://aurenixlab.com/api/mcp"
     }
   }

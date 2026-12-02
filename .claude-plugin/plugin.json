@@ -1,0 +1,16 @@
+{
+  "name": "aurenix",
+  "displayName": "Aurenix",
+  "version": "1.0.0",
+  "description": "Read an Aurenix workspace: brands, visibility, gaps, sources and fact checks.",
+  "author": {
+    "name": "Sterlingweb Growth Labs Private Limited",
+    "url": "https://aurenixlab.com"
+  },
+  "homepage": "https://aurenixlab.com",
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://aurenixlab.com/developers",
+  "supportUrl": "https://aurenixlab.com/contact",
+  "privacyPolicyUrl": "https://aurenixlab.com/privacy-policy",
+  "termsOfServiceUrl": "https://aurenixlab.com/terms-of-service"
+}
