@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aurenixlab/visibility",
+  "description": "Read an Aurenix workspace: brands, visibility, gaps, sources and fact checks.",
+  "repository": {
+    "url": "https://github.com/pravinsonawane71/aurenix-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aurenixlab.com/api/mcp"
+    }
+  ]
+}
