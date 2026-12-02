@@ -23,6 +23,12 @@ Add this remote server and press Connect. Aurenix opens in the browser. Sign in 
 
 The same block is in [`.mcp.json`](.mcp.json).
 
+## ChatGPT and Codex
+
+The plugin package is [plugin.json](plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow is [skills/read-workspace/SKILL.md](skills/read-workspace/SKILL.md).
+
+`dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history.
+
 ## Connect with an API key
 
 Create a read-only key in the workspace under Settings → API. It is shown once and starts with `axk_`.

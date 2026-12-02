@@ -1,0 +1,13 @@
+interface:
+  display_name: "Read the workspace"
+  short_description: "Read visibility and the audit"
+  icon_small: "./assets/icon.png"
+  default_prompt: "List my Aurenix brands and show where the first one is missing."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "aurenix"
+      description: "Read brands, visibility, gaps, sources, fact checks, and the audit work plan."
+      transport: "streamable_http"
+      url: "https://aurenixlab.com/api/mcp"
