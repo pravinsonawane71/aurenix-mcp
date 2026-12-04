@@ -25,11 +25,13 @@ The same block is in [`.mcp.json`](.mcp.json).
 
 ## Claude directory
 
-Submit the [`claude`](claude) folder, not the repository root. That folder is the Claude plugin: `.claude-plugin/plugin.json`, its icon, and `.mcp.json`. The ChatGPT package stays outside it because Claude Code would load its `agents` folder as an agent.
+The plugin is the repository root. Its name in [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) is `aurenix`. Leave the plugin path empty so the directory reads that file.
 
 ## ChatGPT and Codex
 
-The plugin package is [openai/plugin.json](openai/plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow is [openai/skills/read-workspace/SKILL.md](openai/skills/read-workspace/SKILL.md).
+The plugin package is [openai/plugin.json](openai/plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow source is [openai/read-workspace.md](openai/read-workspace.md).
+
+`dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history. The ZIP places the workflow where ChatGPT reads a skill.
 
 `dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history.
 
