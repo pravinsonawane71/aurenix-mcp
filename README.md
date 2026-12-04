@@ -23,9 +23,13 @@ Add this remote server and press Connect. Aurenix opens in the browser. Sign in 
 
 The same block is in [`.mcp.json`](.mcp.json).
 
+## Claude directory
+
+Submit the [`claude`](claude) folder, not the repository root. That folder is the Claude plugin: `.claude-plugin/plugin.json`, its icon, and `.mcp.json`. The ChatGPT package stays outside it because Claude Code would load its `agents` folder as an agent.
+
 ## ChatGPT and Codex
 
-The plugin package is [plugin.json](plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow is [skills/read-workspace/SKILL.md](skills/read-workspace/SKILL.md).
+The plugin package is [openai/plugin.json](openai/plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow is [openai/skills/read-workspace/SKILL.md](openai/skills/read-workspace/SKILL.md).
 
 `dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history.
 
