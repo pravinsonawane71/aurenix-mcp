@@ -25,15 +25,13 @@ The same block is in [`.mcp.json`](.mcp.json).
 
 ## Claude directory
 
-The plugin is the repository root. Its name in [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) is `aurenix`. Leave the plugin path empty so the directory reads that file.
+The plugin is the repository root. Its name in [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) is `aurenix`, version 1.0.1. Leave the plugin path empty so the directory reads that file. The license is [LICENSE.md](LICENSE.md).
 
 ## ChatGPT and Codex
 
 The plugin package is [openai/plugin.json](openai/plugin.json). It connects to the same server and signs the user in with dynamic client registration. The workflow source is [openai/read-workspace.md](openai/read-workspace.md).
 
-`dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history. The ZIP places the workflow where ChatGPT reads a skill.
-
-`dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history.
+`dist/` holds a ZIP of that package for the ChatGPT plugin form. It is not part of the git history. The ZIP places the workflow where ChatGPT reads a skill. Do not commit `.env` or `dist/`.
 
 ## Connect with an API key
 
